@@ -1,0 +1,13 @@
+# Dipendenze runtime - ImportFattureInCloud
+# Python >= 3.10 (testato su 3.12/3.13)
+# Versioni verificate installando in venv pulito il 2026-09-10
+
+fattureincloud-python-sdk==2.1.5
+mysql-connector-python==9.5.0
+python-dotenv==1.2.3
+requests==2.34.2
+
+# Dipendenze transitive risolte automaticamente da pip:
+#   pydantic, pydantic-core, annotated-types, typing-extensions,
+#   typing-inspection, python-dateutil, six, urllib3, certifi,
+#   charset-normalizer, idna
